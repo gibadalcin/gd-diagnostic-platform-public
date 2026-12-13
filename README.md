@@ -299,13 +299,13 @@ architecture/ADR/
 
 ## Status
 
-🚧 **Em desenvolvimento ativo.**
+🚧 **Em desenvolvimento ativo.** Não há declaração de versão homologada para distribuição.
 
 Status atual:
 
 - Runtime modular em evolução.
 - Interface principal em desenvolvimento.
-- Módulos iniciais de manutenção e diagnóstico em construção.
+- Módulos de diagnóstico, hardware, manutenção, rede, agendamento, segurança, sistema e Winget presentes na estrutura do projeto; disponibilidade das ações depende das capacidades e validações do runtime.
 - Exportação de evidências em TXT e JSON conforme módulos.
 - Testes automatizados em expansão.
 - Documentação técnica em evolução.
@@ -337,10 +337,6 @@ Este repositório existe para apresentar o projeto de forma pública, profission
 Desenvolvido por **Gilberto Dalcin**.
 
 <p>
-  <a href="https://linkedin.com/in/gilbertodalcin" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Gilberto%20Dalcin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn - Gilberto Dalcin">
-  </a>
-  &nbsp;&nbsp;
   <a href="https://github.com/gibadalcin" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-gibadalcin-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub - gibadalcin">
   </a>
