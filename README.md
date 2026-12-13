@@ -175,7 +175,7 @@ O projeto foi organizado com foco em modularidade, clareza e separação de resp
 Estrutura conceitual do projeto principal:
 
 ```txt
-olinx-nexa-pc/
+gd-diagnostic-platform/
 ├── core/                 # Runtime, contratos, execução, segurança e ciclo de vida
 ├── modules/              # Módulos de diagnóstico, manutenção e automação
 ├── shared/               # Recursos compartilhados e estruturas auxiliares
@@ -347,3 +347,5 @@ Desenvolvido por **Gilberto Dalcin**.
 ## Observação
 
 O **GD Diagnostic Platform** representa uma construção autoral voltada a explorar desenvolvimento desktop com Python, arquitetura modular, automação local, segurança operacional, documentação técnica e evolução incremental de uma aplicação voltada a suporte e manutenção em ambiente Windows.
+
+[Identidade e compatibilidade](IDENTITY.md) · [Gilberto Dalcin (GD)](https://github.com/gibadalcin)
