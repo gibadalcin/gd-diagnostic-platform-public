@@ -1,8 +1,8 @@
-# GD Nexa PC
+# GD Diagnostic Platform
 
 
 
-O **GD Nexa PC** é uma aplicação desktop autoral em desenvolvimento, criada em **Python** para manutenção, diagnóstico e automação segura em ambiente Windows.
+O **GD Diagnostic Platform** é uma aplicação desktop autoral em desenvolvimento, criada em **Python** para manutenção, diagnóstico e automação segura em ambiente Windows.
 
 Mais do que um utilitário tradicional, o projeto explora uma abordagem baseada em **Runtime Modular Declarativo**, separando interface, regras operacionais, execução de processos e feedback técnico.
 
@@ -32,9 +32,9 @@ Mais do que um utilitário tradicional, o projeto explora uma abordagem baseada 
 
 ## Visão geral
 
-O **GD Nexa PC** foi pensado como uma superfície operacional contextual para organizar tarefas de suporte, centralizar diagnósticos e executar ações técnicas no Windows com mais controle, rastreabilidade e segurança.
+O **GD Diagnostic Platform** foi pensado como uma superfície operacional contextual para organizar tarefas de suporte, centralizar diagnósticos e executar ações técnicas no Windows com mais controle, rastreabilidade e segurança.
 
-Ferramentas tradicionais de manutenção normalmente misturam interface, regras operacionais e comandos do sistema em uma única camada. O Nexa segue uma abordagem diferente: capacidades do ambiente são tratadas como ações declarativas, executadas por um pipeline controlado de validação, segurança, execução e observabilidade.
+Ferramentas tradicionais de manutenção normalmente misturam interface, regras operacionais e comandos do sistema em uma única camada. A plataforma segue uma abordagem diferente: capacidades do ambiente são tratadas como ações declarativas, executadas por um pipeline controlado de validação, segurança, execução e observabilidade.
 
 Essa separação permite que a aplicação evolua de forma modular, sem acoplar a interface à execução do sistema operacional.
 
@@ -42,7 +42,7 @@ Essa separação permite que a aplicação evolua de forma modular, sem acoplar 
 
 ## Ciclo operacional
 
-Todo fluxo operacional do Nexa segue um ciclo controlado:
+Todo fluxo operacional da plataforma segue um ciclo controlado:
 
 ```txt
 Detectar
@@ -346,4 +346,4 @@ Desenvolvido por **Gilberto Dalcin**.
 
 ## Observação
 
-O **GD Nexa PC** representa uma construção autoral voltada a explorar desenvolvimento desktop com Python, arquitetura modular, automação local, segurança operacional, documentação técnica e evolução incremental de uma aplicação voltada a suporte e manutenção em ambiente Windows.
+O **GD Diagnostic Platform** representa uma construção autoral voltada a explorar desenvolvimento desktop com Python, arquitetura modular, automação local, segurança operacional, documentação técnica e evolução incremental de uma aplicação voltada a suporte e manutenção em ambiente Windows.
